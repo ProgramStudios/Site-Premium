@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a0a;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    line-height: 1.1;
+}
+
+.hero p {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #aaaaaa;
+}
+
+.btn {
+    margin-top: 40px;
+    padding: 14px 40px;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d4af37;
+    color: #000;
+}
+
+.about {
+    padding: 140px 15%;
+    text-align: center;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+
+.about p {
+    color: #bbbbbb;
+    max-width: 700px;
+    margin: auto;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 120px 10%;
+}
+
+.card {
+    border: 1px solid #222;
+    padding: 50px;
+    width: 320px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.card:hover {
+    border-color: #d4af37;
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #999;
+}
+
+.cta {
+    text-align: center;
+    padding: 150px 10%;
+}
+
+.cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    margin-bottom: 40px;
+}
+
+.btn-gold {
+    padding: 16px 50px;
+    background: #d4af37;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+footer {
+    text-align: center;
+    padding: 50px;
+    color: #777;
+    font-size: 14px;
+}
